@@ -4,10 +4,10 @@ Database and SQL coursework from Beirut Arab University. The original Word docum
 
 ## Lab index
 
-| Lab | Topic | Original repository |
-| --- | --- | --- |
-| [Lab 01](Lab-01/) | Database coursework document | [Original](https://github.com/ihabyehia-dev/SQL1) |
-| [Lab 02](Lab-02/) | SQL coursework document | [Original](https://github.com/ihabyehia-dev/SQL_2) |
+| Lab | Topic |
+| --- | --- |
+| [Lab 01](Lab-01/) | Database coursework document |
+| [Lab 02](Lab-02/) | SQL coursework document |
 
 ## Using the exercises
 
@@ -15,7 +15,7 @@ Open each lab's DOCX file in a compatible word processor and consult its README.
 
 ## About this collection
 
-These are university learning exercises, not production applications. The collection contains consolidated file snapshots. The original repositories remain available for their individual commit histories. Original non-README files were checked against their source repositories by Git blob hash; the consolidation does not imply that every exercise has been rebuilt or tested.
+These are university learning exercises, not production applications. The collection contains consolidated file snapshots. The original repositories have been retired; their Git histories have been backed up locally. Original non-README files were checked against their source repositories by Git blob hash; the consolidation does not imply that every exercise has been rebuilt or tested.
 
 ## Other university coursework
 
